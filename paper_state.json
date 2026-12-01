@@ -1,12 +1,16 @@
 {
-  "cash": 35.0,
+  "cash": 20.0,
   "positions": {
     "SOL": {
       "qty": 0.2110984253841397,
       "entry": 70.63055999999999
+    },
+    "ETH": {
+      "qty": 0.008814453883542859,
+      "entry": 1691.5398499999997
     }
   },
-  "peak": 50.031993834915085,
+  "peak": 50.428179420579426,
   "halted": false,
   "trades": [
     {
@@ -15,15 +19,22 @@
       "side": "BUY",
       "amount": 15,
       "reason": "trend breakout"
+    },
+    {
+      "time": "2026-12-01T02:59:43.868625+00:00",
+      "asset": "ETH",
+      "side": "BUY",
+      "amount": 15,
+      "reason": "trend breakout"
     }
   ],
-  "equity": 49.8559,
-  "profit": -0.1441,
-  "return_pct": -0.29,
-  "updated": "2026-11-30T12:26:38.828324+00:00",
+  "equity": 50.2191,
+  "profit": 0.2191,
+  "return_pct": 0.44,
+  "updated": "2026-12-01T02:59:43.868653+00:00",
   "market_prices": {
-    "BTC": 59172.39,
-    "ETH": 1646.99,
-    "SOL": 70.87
+    "BTC": 60147.63,
+    "ETH": 1689.85,
+    "SOL": 73.6
   }
 }
