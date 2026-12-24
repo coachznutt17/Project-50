@@ -193,13 +193,13 @@
       "reason": "trend breakout"
     }
   ],
-  "equity": 43.6514,
-  "profit": -6.3486,
-  "return_pct": -12.7,
-  "updated": "2026-12-23T20:38:56.711251+00:00",
+  "equity": 43.5965,
+  "profit": -6.4035,
+  "return_pct": -12.81,
+  "updated": "2026-12-24T00:50:17.734930+00:00",
   "market_prices": {
-    "BTC": 47140.31,
-    "ETH": 1517.23,
-    "SOL": 59.32
+    "BTC": 46984.64,
+    "ETH": 1525.79,
+    "SOL": 58.94
   }
 }
